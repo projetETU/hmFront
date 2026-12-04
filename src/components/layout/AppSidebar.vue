@@ -203,13 +203,13 @@ const menuGroups = [
         icon: ShoppingBag,
         name: "Commande",
         path: "/commande",
-        mety: user.value.role.name === "ADMIN" ? true : false,
+        mety: true,
       },
       {
         icon: FileText,
         name: "Mes factures",
         path: "/mes-commande",
-        mety: true,
+        mety: user.value.role.name === "ADMIN" ? true : false,
       },
       {
         icon: History,
