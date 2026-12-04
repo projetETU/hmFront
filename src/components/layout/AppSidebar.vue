@@ -174,7 +174,7 @@ import {
 import BoxCubeIcon from "@/icons/BoxCubeIcon.vue";
 import { useSidebar } from "@/composables/useSidebar";
 import { CircleQuestionMark, FileText, Handbag } from "@lucide/vue";
-import { Apple, BadgeDollarSign, CircleDollarSign, CircleUser, Database, DollarSign, Factory, Fingerprint, History, Package, ShoppingBag, ShoppingCart, Truck, UtensilsCrossed, Zap } from "lucide-vue-next";
+import { Apple, BadgeDollarSign, CircleDollarSign, CircleUser, Database, DollarSign, Factory, Fingerprint, History, MapPin, MapPinCheck, Package, ShoppingBag, ShoppingCart, Truck, UtensilsCrossed, Zap } from "lucide-vue-next";
 import Stock from "@/views/Stock/Stock.vue";
 
 const route = useRoute();
@@ -209,7 +209,7 @@ const menuGroups = [
         icon: FileText,
         name: "Mes factures",
         path: "/mes-commande",
-        mety: user.value.role.name === "ADMIN" ? true : false,
+        mety: true,
       },
       {
         icon: History,
@@ -227,6 +227,12 @@ const menuGroups = [
         icon: Factory,
         name: "Point de vente",
         path: "/point-de-vente",
+        mety: user.value.role.name === "ADMIN" ? true : false,
+      },
+          {
+        icon: MapPin,
+        name: "Quartier",
+        path: "/quartier",
         mety: user.value.role.name === "ADMIN" ? true : false,
       }
     ],
@@ -318,7 +324,7 @@ const menuGroups = [
         icon: Database,
         name: "Mes données",
         path: "/data",
-        mety: true,
+        mety: user.value.role.name === "ADMIN" ? true : false,
       },
 
               {

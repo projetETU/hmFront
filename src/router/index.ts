@@ -46,7 +46,7 @@ const router = createRouter({
       props: true,
     },
 
-        {
+    {
       path: '/production',
       name: 'Production',
       component: () => import('../views/Stock/Production.vue'),
@@ -100,7 +100,7 @@ const router = createRouter({
       component: () => import('../views/Fournisseur/Fournisseur.vue'),
       meta: { title: 'Fournisseurs' },
     },
- {
+    {
       path: '/stock',
       name: 'Stock',
       component: () => import('../views/Stock/Stock.vue'),
@@ -116,53 +116,59 @@ const router = createRouter({
 
     {
       path: '/produit',
-      name:'Produit',
+      name: 'Produit',
       component: () => import('../views/Achat/Produit/Produit.vue'),
       meta: { title: 'Produits' },
     },
 
-        {
+    {
       path: '/categorie',
-      name:'Categorie',
+      name: 'Categorie',
       component: () => import('../views/Achat/Categorie/Categorie.vue'),
       meta: { title: 'Categories' },
     },
 
-           {
+    {
       path: '/departement',
-      name:'Departement',
+      name: 'Departement',
       component: () => import('../views/Departement/Departement.vue'),
       meta: { title: 'Departements' },
     },
 
-               {
+    {
       path: '/modePaiement',
-      name:'Mode Paiement',
+      name: 'Mode Paiement',
       component: () => import('../views/ModePaiement/ModePaiement.vue'),
       meta: { title: 'Mode paiement' },
     },
 
-                {
+    {
       path: '/mesAchats',
-      name:'Mes achats',
+      name: 'Mes achats',
       component: () => import('../views/Achat/MesAchats.vue'),
       meta: { title: 'Mes achats' },
     },
-  
-                    {
+
+    {
       path: '/achat',
-      name:'Achat',
+      name: 'Achat',
       component: () => import('../views/Achat/Achat.vue'),
       meta: { title: 'Achat' },
     },
+        {
+      path: '/quartier',
+      name: 'Quartier',
+      component: () => import('../views/Quartier/Quartier.vue'),
+      meta: { title: 'Quartier' },
+    },
 
-                      {
+    {
       path: '/historique-mouvement-stock-ingredient',
-      name:'historique-mouvement-stock-ingredient',
+      name: 'historique-mouvement-stock-ingredient',
       component: () => import('../views/Stock/Ingredient/Historique.vue'),
       meta: { title: 'Historique des mouvements de stock' },
     },
-  
+
 
 
 
